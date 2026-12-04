@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mahnoor Mahnoor · Machine Learning Specialist</title>
+<meta name="description" content="Mahnoor Mahnoor: Machine Learning Specialist at LUMI AI Factory (CSC). AI agents on HPC, LLMs, RAG, and medical imaging.">
+<meta property="og:title" content="Mahnoor Mahnoor · Machine Learning Specialist">
+<meta property="og:description" content="AI agents on HPC, LLMs, RAG, and medical imaging. LUMI AI Factory, CSC – IT Center for Science.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#f7f5f0; --surface:#ffffff; --ink:#1b1d22; --muted:#5d626d; --line:#e4e0d6;
+    --accent:#0f6b5c; --accent-soft:#e2f0ec; --chip:#efece4;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --bg:#111315; --surface:#181b1e; --ink:#eceae4; --muted:#9aa0a8; --line:#2a2e33;
+      --accent:#5cc7b0; --accent-soft:#16302b; --chip:#22262a; }
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{background:var(--bg);color:var(--ink);font:16px/1.65 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+  a{color:var(--accent);text-decoration:none}
+  a:hover{text-decoration:underline}
+  .wrap{max-width:880px;margin:0 auto;padding:0 24px}
+
+  nav{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  nav .wrap{display:flex;justify-content:space-between;align-items:center;height:56px}
+  nav .brand{font-family:Fraunces,serif;font-weight:600;color:var(--ink);font-size:18px}
+  nav ul{display:flex;gap:22px;list-style:none;font-size:14px}
+  nav ul a{color:var(--muted)}
+  nav ul a:hover{color:var(--ink);text-decoration:none}
+  @media (max-width:720px){ nav ul{display:none} }
+
+  header.hero{padding:88px 0 56px}
+  .eyebrow{font-family:"JetBrains Mono",monospace;font-size:13px;color:var(--accent);letter-spacing:.04em;text-transform:uppercase}
+  h1{font-family:Fraunces,serif;font-weight:600;font-size:clamp(40px,7vw,64px);line-height:1.05;margin:14px 0 18px;letter-spacing:-.02em}
+  .lede{font-size:clamp(18px,2.3vw,21px);color:var(--muted);max-width:640px}
+  .lede strong{color:var(--ink);font-weight:500}
+  .meta{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:26px;font-size:14px;color:var(--muted)}
+  .links{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+  .btn{display:inline-flex;align-items:center;gap:8px;padding:10px 16px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--ink);font-size:14px;font-weight:500}
+  .btn:hover{border-color:var(--accent);text-decoration:none}
+  .btn.primary{background:var(--accent);border-color:var(--accent);color:var(--bg)}
+  .btn svg{width:16px;height:16px}
+
+  .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:14px;overflow:hidden;margin-bottom:24px}
+  .stat{background:var(--surface);padding:20px}
+  .stat b{display:block;font-family:Fraunces,serif;font-size:30px;font-weight:600;line-height:1.1}
+  .stat span{display:block;font-size:13px;line-height:1.4;color:var(--muted);margin-top:4px}
+  @media (max-width:640px){ .stats{grid-template-columns:1fr} }
+
+  section{padding:56px 0;border-top:1px solid var(--line)}
+  h2{font-family:Fraunces,serif;font-weight:600;font-size:28px;margin-bottom:24px;letter-spacing:-.01em}
+  h2 small{display:block;font-family:"JetBrains Mono",monospace;font-size:12px;color:var(--accent);letter-spacing:.06em;text-transform:uppercase;font-weight:500;margin-bottom:6px}
+  p + p{margin-top:14px}
+
+  .timeline{list-style:none;position:relative}
+  .timeline li{position:relative;padding:0 0 28px 26px;border-left:2px solid var(--line)}
+  .timeline li:last-child{padding-bottom:0}
+  .timeline li::before{content:"";position:absolute;left:-7px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--bg);border:2px solid var(--accent)}
+  .timeline h3{font-size:17px;font-weight:600}
+  .timeline .org{color:var(--muted);font-size:14px;margin-bottom:6px}
+  .timeline p{font-size:15px}
+
+  .cards{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+  @media (max-width:640px){ .cards{grid-template-columns:1fr} }
+  .card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:20px}
+  .card h3{font-size:16px;font-weight:600;margin-bottom:6px}
+  .card p{font-size:14.5px;color:var(--muted)}
+  .tag{display:inline-block;font-family:"JetBrains Mono",monospace;font-size:11.5px;color:var(--accent);background:var(--accent-soft);padding:2px 8px;border-radius:6px;margin-bottom:10px}
+
+  .pubs{list-style:none;display:grid;gap:14px}
+  .pub{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:20px}
+  .pub .venue{font-family:"JetBrains Mono",monospace;font-size:12px;color:var(--muted)}
+  .pub h3{font-family:Fraunces,serif;font-size:19px;font-weight:600;line-height:1.3;margin:6px 0 8px}
+  .pub .authors{font-size:14px;color:var(--muted)}
+  .pub .authors b{color:var(--ink);font-weight:600}
+  .pub p.sum{font-size:14.5px;margin-top:8px}
+  .pub a.doi{display:inline-block;margin-top:10px;font-size:13.5px;font-weight:500}
+
+  .list{list-style:none;display:grid;gap:16px}
+  .list li{display:grid;grid-template-columns:110px 1fr;gap:16px}
+  .list .when{font-family:"JetBrains Mono",monospace;font-size:13px;color:var(--muted);padding-top:2px}
+  .list h3{font-size:16px;font-weight:600}
+  .list p{font-size:14.5px;color:var(--muted)}
+  @media (max-width:560px){ .list li{grid-template-columns:1fr;gap:2px} }
+
+  .skills{display:grid;gap:18px}
+  .skills h3{font-size:13px;font-weight:600;color:var(--muted);text-transform:uppercase;letter-spacing:.06em;margin-bottom:8px}
+  .chips{display:flex;flex-wrap:wrap;gap:8px}
+  .chip{background:var(--chip);border-radius:8px;padding:6px 12px;font-size:14px}
+
+  footer{padding:56px 0 72px;border-top:1px solid var(--line)}
+  footer p{color:var(--muted);font-size:14px;margin-top:24px}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="brand" href="#">Mahnoor</a>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#publications">Publications</a></li>
+      <li><a href="#talks">Talks</a></li>
+      <li><a href="#skills">Skills</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main class="wrap">
+
+  <header class="hero">
+    <div class="eyebrow">Machine Learning Specialist · LUMI AI Factory</div>
+    <h1>Mahnoor Mahnoor</h1>
+    <p class="lede">I help startups, SMEs and research teams <strong>build and scale AI on LUMI</strong>, one of Europe's most powerful supercomputers. My current focus is <strong>AI agents on HPC systems</strong>. I came to AI through <strong>medical imaging</strong>.</p>
+    <div class="meta">
+      <span>📍 Espoo, Finland</span>
+      <span>🏢 CSC – IT Center for Science</span>
+      <span>🎓 MSc Biomedical Imaging, University of Turku</span>
+    </div>
+    <div class="links">
+      <a class="btn primary" href="https://www.linkedin.com/in/mahnoorkhalid31" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
+        LinkedIn</a>
+      <a class="btn" href="https://github.com/mahnoormahnoorr" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .3a12 12 0 0 0-3.8 23.38c.6.12.83-.26.83-.57v-2c-3.34.73-4.04-1.6-4.04-1.6-.55-1.4-1.34-1.77-1.34-1.77-1.08-.74.09-.73.09-.73 1.2.09 1.83 1.24 1.83 1.24 1.07 1.83 2.8 1.3 3.49 1 .1-.78.42-1.3.76-1.6-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.13-.3-.54-1.52.12-3.18 0 0 1-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.28-1.55 3.29-1.23 3.29-1.23.66 1.66.25 2.88.12 3.18.77.84 1.23 1.91 1.23 3.22 0 4.61-2.8 5.62-5.48 5.92.43.37.81 1.1.81 2.22v3.29c0 .32.22.7.83.58A12 12 0 0 0 12 .3"/></svg>
+        GitHub</a>
+      <a class="btn" href="#publications">Publications</a>
+      <!-- Optional: add your email
+      <a class="btn" href="mailto:you@example.com">Email</a> -->
+    </div>
+  </header>
+
+  <div class="stats">
+    <div class="stat"><b>3</b><span>peer-reviewed papers</span></div>
+    <div class="stat"><b>4</b><span>talks &amp; workshops</span></div>
+    <div class="stat"><b>1</b><span>research grant (Valto Takala Fund)</span></div>
+  </div>
+
+  <section id="about">
+    <h2><small>01 · About</small>From medical images to supercomputers</h2>
+    <p>I'm a Machine Learning Specialist at CSC – IT Center for Science, working in the LUMI AI Factory. Day to day, I help organisations build and scale AI on LUMI. I've worked on LLM quantization, retrieval-augmented generation, fine-tuning speech LLMs for Finnish, and supporting EU AI regulatory sandboxes (EUSAiR). Lately, most of my work is on AI agents running on HPC systems.</p>
+    <p>My path into AI started in medical imaging. For my master's thesis at the Turku PET Centre, I used conditional GANs to generate synthetic brain tumour MRI data and improve CNN classification.</p>
+    <p>I also care about making education and new technology accessible, whether that's teaching researchers to use AI agents responsibly or helping international students find their place in Finland.</p>
+  </section>
+
+  <section id="experience">
+    <h2><small>02 · Experience &amp; Education</small>Where I've worked and studied</h2>
+    <ul class="timeline">
+      <li>
+        <h3>Junior Machine Learning Specialist</h3>
+        <div class="org">CSC – IT Center for Science · LUMI AI Factory · Espoo</div>
+        <p>Expert support and training for AI users on LUMI. Projects include AI agents on HPC, RAG, LLM quantization, Finnish speech-LLM fine-tuning, and the EUSAiR regulatory sandbox.</p>
+      </li>
+      <li>
+        <h3>Trainee, AI Expert Support and Training</h3>
+        <div class="org">CSC – IT Center for Science · LUMI AI Factory</div>
+        <p>Worked on LLM quantization, an experimentation sandbox, and RAG. Co-organised CSC's internal AI Hackathon.</p>
+      </li>
+      <li>
+        <h3>MSc, Biomedical Imaging</h3>
+        <div class="org">University of Turku · Turku PET Centre</div>
+        <p>Thesis: <em>Data Augmentation with Conditional GANs for Deep Learning-based Classification of Brain Tumor MR Images</em>. Supported by the Valto Takala Fund grant. Also served as an international student ambassador.</p>
+      </li>
+      <li>
+        <h3>Global UGRAD Exchange Program</h3>
+        <div class="org">Southeast Missouri State University (SEMO) · 2021</div>
+        <p>A U.S. Department of State–funded undergraduate exchange.</p>
+      </li>
+    </ul>
+  </section>
+
+  <section id="work">
+    <h2><small>03 · Selected Work</small>What I build</h2>
+    <div class="cards">
+      <div class="card"><span class="tag">AI agents · HPC</span><h3>Agentic AI on LUMI</h3><p>Coding agents running inside the LUMI AI Factory agent container, connected to open LLMs and an MCP server for live documentation. The agent writes the code and you review and submit it.</p></div>
+      <div class="card"><span class="tag">LLMs</span><h3>Finnish speech-LLM fine-tuning</h3><p>Adapting speech LLMs to Finnish using LUMI's GPU resources.</p></div>
+      <div class="card"><span class="tag">LLMs · Efficiency</span><h3>Quantization &amp; RAG</h3><p>LLM quantization experiments and retrieval-augmented generation pipelines for LUMI users.</p></div>
+      <div class="card"><span class="tag">AI policy</span><h3>EUSAiR regulatory sandboxes</h3><p>Technical support for EU AI regulatory sandboxes, which help organisations test AI systems against upcoming regulation.</p></div>
+      <div class="card"><span class="tag">Generative models · Imaging</span><h3>GAN-based MRI augmentation</h3><p>DC-GANs and conditional GANs that synthesise brain tumour MRI to improve CNN classification when data is scarce.</p></div>
+      <div class="card"><span class="tag">Community</span><h3>CSC AI Hackathon</h3><p>Co-organised an internal hackathon where colleagues explored new applications of AI.</p></div>
+    </div>
+  </section>
+
+  <section id="publications">
+    <h2><small>04 · Publications</small>Peer-reviewed research</h2>
+    <ul class="pubs">
+      <li class="pub">
+        <div class="venue">Applied Sciences (MDPI) · 2024 · 14(24), 11822</div>
+        <h3>Exploring Generative Adversarial Network-Based Augmentation of Magnetic Resonance Brain Tumor Images</h3>
+        <div class="authors"><b>Mahnoor M.</b>, Rainio O., Klén R.</div>
+        <p class="sum">How the number of GAN-generated images, and their ratio to real images, affects brain tumour classification accuracy.</p>
+        <a class="doi" href="https://doi.org/10.3390/app142411822" target="_blank" rel="noopener">doi:10.3390/app142411822 ↗</a>
+      </li>
+      <li class="pub">
+        <div class="venue">Emergency Care and Medicine (MDPI) · 2024 · 1(4)</div>
+        <h3>Examining Emphysematous Pyelonephritis: A Case Study on Diagnosis and Outcomes</h3>
+        <div class="authors"><b>Mahnoor M.</b>, Ali S.A., Nasir S., Azmat M., Farooqi H.M.U.</div>
+        <p class="sum">The role of CT in diagnosing EPN in diabetic patients, and outcomes of targeted antibiotic therapy. A collaboration across Finland, the USA and Pakistan.</p>
+        <a class="doi" href="https://doi.org/10.3390/ecm1040045" target="_blank" rel="noopener">doi:10.3390/ecm1040045 ↗</a>
+      </li>
+      <li class="pub">
+        <div class="venue">Gastrointestinal Disorders (MDPI) · 2024 · 6(2), 380–401</div>
+        <h3>Focused Ultrasound as Targeted Therapy for Colorectal Cancer: A Comprehensive Review</h3>
+        <div class="authors">Farooqi M.A., <b>Mahnoor M.</b>, Delgado K.M., Dahlgren W.T.-T., Kang C.-U., Farooqi H.M.U.</div>
+        <p class="sum">A review of therapeutic focused ultrasound as a way to reshape the tumour microenvironment, written with collaborators in the USA and South Korea.</p>
+        <a class="doi" href="https://doi.org/10.3390/gidisord6020026" target="_blank" rel="noopener">doi:10.3390/gidisord6020026 ↗</a>
+      </li>
+    </ul>
+  </section>
+
+  <section id="talks">
+    <h2><small>05 · Talks &amp; Workshops</small>Teaching and speaking</h2>
+    <ul class="list">
+      <li><div class="when">Nov 2026</div><div><h3>Run AI Agents with LUMI Supercomputer</h3><p>Workshop leader for LUMI AI Factory (hybrid, Espoo and online), co-taught with Artur Voit-Antal.</p></div></li>
+      <li><div class="when">2026</div><div><h3>AI Agents with the LUMI Supercomputer, Nordic AI Factory Summit</h3><p>Stockholm. Co-organised and led a fully booked workshop that brought together the LUMI AI Factory and Sweden AI Factory. <a href="https://lnkd.in/dR4B-aHX" target="_blank" rel="noopener">Materials ↗</a></p></div></li>
+      <li><div class="when">2025</div><div><h3>Turku PET Symposium</h3><p>Presented "Data Augmentation with Conditional GANs for Deep Learning-based Brain Tumor MRI Classification."</p></div></li>
+      <li><div class="when">2025</div><div><h3>Study and Stay in Turku</h3><p>Alumni speaker for the University of Turku, sharing my career path with students.</p></div></li>
+    </ul>
+  </section>
+
+  <section id="honors">
+    <h2><small>06 · Honours &amp; Community</small>Recognition and giving back</h2>
+    <ul class="list">
+      <li><div class="when">Grant</div><div><h3>Valto Takala Fund Grant</h3><p>Turku Finnish University Society. Awarded for my master's thesis research on cGAN-based MRI augmentation.</p></div></li>
+      <li><div class="when">Alumna</div><div><h3>Global UGRAD Program, SEMO '21</h3><p>Competitive U.S. undergraduate exchange scholarship.</p></div></li>
+      <li><div class="when">Podcast</div><div><h3>FINN-ISH: Tales of Integration</h3><p>Co-created a four-part podcast series with UTU international student ambassadors, including an episode with the Mayor of Turku.</p></div></li>
+      <li><div class="when">Event</div><div><h3>Meet People &amp; Integrate</h3><p>Organised the University of Turku's first event of this kind to support international students settling into Finnish society.</p></div></li>
+    </ul>
+  </section>
+
+  <section id="skills">
+    <h2><small>07 · Skills</small>Toolbox</h2>
+    <div class="skills">
+      <div><h3>AI &amp; ML</h3><div class="chips">
+        <span class="chip">LLMs</span><span class="chip">AI agents</span><span class="chip">RAG</span><span class="chip">Fine-tuning</span><span class="chip">Quantization</span><span class="chip">GANs / cGANs</span><span class="chip">CNNs</span><span class="chip">MCP</span>
+      </div></div>
+      <div><h3>Engineering &amp; HPC</h3><div class="chips">
+        <span class="chip">Python</span><span class="chip">PyTorch</span><span class="chip">HPC</span><span class="chip">Slurm</span><span class="chip">LUMI</span><span class="chip">Containers</span><span class="chip">Git</span>
+      </div></div>
+      <div><h3>Domain</h3><div class="chips">
+        <span class="chip">Medical image analysis</span><span class="chip">MRI</span><span class="chip">CT</span><span class="chip">PET imaging</span><span class="chip">EU AI regulation</span>
+      </div></div>
+      <div><h3>Beyond code</h3><div class="chips">
+        <span class="chip">Technical training</span><span class="chip">Workshop design</span><span class="chip">Public speaking</span><span class="chip">Event organising</span><span class="chip">Science communication</span>
+      </div></div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <h2><small>08 · Contact</small>Let's connect</h2>
+    <p style="margin-top:0;font-size:16px;color:var(--ink)">If you're working on AI at scale, medical imaging, or bringing AI to new users, I'd love to hear from you.</p>
+    <div class="links">
+      <a class="btn primary" href="https://www.linkedin.com/in/mahnoorkhalid31" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn" href="https://github.com/mahnoormahnoorr" target="_blank" rel="noopener">GitHub</a>
+    </div>
+    <p>© <span id="y"></span> Mahnoor Mahnoor · Espoo, Finland</p>
+  </div>
+</footer>
+<script>document.getElementById('y').textContent=new Date().getFullYear();</script>
+</body>
+</html>
